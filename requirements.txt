@@ -1,0 +1,6 @@
+dotenv
+gtts
+playsound3
+wikipedia
+pygame-ce
+requests
