@@ -1,7 +1,6 @@
 import os
 from dotenv import load_dotenv
 from gtts import gTTS
-import playsound
 import wikipedia
 import threading
 import pygame 
@@ -9,8 +8,7 @@ from pathlib import Path
 from tkinter import Tk, Canvas, Entry, Text, Button, PhotoImage
 from tkinter import scrolledtext
 import tkinter as tk
-import json
-import requests
+
 
 OUTPUT_PATH = Path(__file__).parent
 print(OUTPUT_PATH)
